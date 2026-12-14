@@ -51,7 +51,7 @@ La skill `configurar-token` te pide el token, lo registra y te avisa cuándo rei
 
 ## 🎯 Cómo usar las skills
 
-Una vez conectado, las 27 skills se disparan por lenguaje natural. Ejemplos:
+Una vez conectado, las 28 skills se disparan por lenguaje natural. Ejemplos:
 
 | Lo que dices | Skill que se activa |
 |---|---|
@@ -69,6 +69,7 @@ Una vez conectado, las 27 skills se disparan por lenguaje natural. Ejemplos:
 | *"me sale el error #1487246, ¿qué hago?"* | `playbook-errores-meta` |
 | *"me rechazaron un anuncio, ¿por qué?"* | `auditor-politicas-meta` |
 | *"créame las campañas en mi cuenta"* | `lanzador-campanas-meta` |
+| *"ponme las columnas de Meta en mi cuenta"* | `columnas-automaticas-meta` |
 
 …y 13 skills más. No tienes que memorizar nombres — habla natural y Claude detecta cuál usar.
 
