@@ -39,6 +39,10 @@ Tienes dos caminos según qué cliente uses:
 4. Se abre el navegador con un formulario de autorización — **pega tu token** y click **Autorizar**
 5. Listo ✅
 
+> En la app, decirle a Claude *"configura mi token"* no activa nada: el token se pega en ese formulario.
+> Si tu cuenta de Claude es de una **organización** (plan Team o Enterprise), mira "No disponible para
+> los miembros de la organización" en Problemas comunes.
+
 #### 🅱️ Si usas Claude Code CLI (terminal)
 
 Después de instalar el plugin (Paso 2), dile a Claude en el chat:
@@ -100,6 +104,9 @@ Las actualizaciones **no llegan solas** a menos que actives la actualización au
 
 **"Couldn't reach the MCP server"** o **"Missing license token"**
 → Tu token no está registrado en este cliente. Repite el Paso 3 con tu token.
+
+**"No disponible para los miembros de la organización"**, no te aparece "Agregar conector personalizado", o la skill te pide el token una y otra vez en la app
+→ Tu cuenta de Claude es parte de una organización (plan Team o Enterprise) y ahí solo un propietario puede agregar conectores. Pídele que agregue un conector personalizado con la dirección `https://mcp.felipevergara.co/mcp` (él no necesita ningún token). Después tú le das **Conectar** y pegas tu token. Si no puedes pedírselo, usa una cuenta personal de Claude (Pro o Max) o Claude Code. No es la VPN, el antivirus ni el país.
 
 **"Este token ya no está activo" / "License is not active" / "License has expired"**
 → Tu token fue renovado (o tu acceso venció). Entra a https://cuenta.felipevergara.co, copia tu token actual en **🔑 Tu token del MCP** y vuelve a conectar: en Claude Code dile a Claude *"configura mi token"*; en Claude Desktop / Cowork edita el conector y vuelve a autorizar con el token nuevo.
